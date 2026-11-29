@@ -75,6 +75,7 @@ main {
     cursor: pointer;
 }
 
+/* Used to add a strikethrough to completed tasks, looked up how to make this */
 .task input[type="checkbox"]:checked ~ input[type="text"] {
     text-decoration: line-through;
     color: black;
