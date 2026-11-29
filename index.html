@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deadline Tracker - Group Project Homepage</title>
+    <link rel="stylesheet" href="css/tasks.css">
+</head>
+
+<body>
+    <header>
+        <h1>Deadline Tracker</h1>
+
+        <nav> <!-- Placeholder navigation links to other pages, can be changed when we decide on final structure -->
+            <a href="index.html" class="active">My Tasks</a>
+            <a href="calendar.html">Calendar</a>
+            <a href="deadlines.html">Deadlines</a>
+            <a href="planner.html">Planner</a>
+            <a href="courses.html">Courses</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>My Tasks</h2>
+        <p>Keep track of your tasks and upcoming deadlines.</p>
+
+        <section class="task-list"> <!-- Task items will be displayed here -->
+
+            <div class="task">
+                <input type="checkbox" aria-label="Mark task as complete"> <!-- Using aria-label for screenreader accessibility -->
+
+                <label for="task1">Task Name:</label>
+                <input type="text" id="task1" placeholder="Enter task name">
+
+                <label for="date1">Due Date:</label>
+                <input type="date" id="date1">
+
+                <label for="priority1">Priority:</label>
+                <select id="priority1">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+            </div>
+            <div class="task">
+                <input type="checkbox" aria-label="Mark task as complete">
+
+                <label for="task2">Task Name:</label>
+                <input type="text" id="task2" placeholder="Enter task name">
+
+                <label for="date2">Due Date:</label>
+                <input type="date" id="date2">
+
+                <label for="priority2">Priority:</label>
+                <select id="priority2">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+            </div>
+            <div class="task">
+                <input type="checkbox" aria-label="Mark task as complete">
+
+                <label for="task3">Task Name:</label>
+                <input type="text" id="task3" placeholder="Enter task name">
+
+                <label for="date3">Due Date:</label>
+                <input type="date" id="date3">
+
+                <label for="priority3">Priority:</label>
+                <select id="priority3">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+            </div>
+            <div class="task">
+                <input type="checkbox" aria-label="Mark task as complete">
+
+                <label for="task4">Task Name:</label>
+                <input type="text" id="task4" placeholder="Enter task name">
+
+                <label for="date4">Due Date:</label>
+                <input type="date" id="date4">
+
+                <label for="priority4">Priority:</label>
+                <select id="priority4">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+            </div>
+            <div class="task">
+                <input type="checkbox" aria-label="Mark task as complete">
+
+                <label for="task5">Task Name:</label>
+                <input type="text" id="task5" placeholder="Enter task name">
+
+                <label for="date5">Due Date:</label>
+                <input type="date" id="date5">
+
+                <label for="priority5">Priority:</label>
+                <select id="priority5">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+            </div>
+            <details> <!-- Wanted to try making a collapsible section for additional tasks -->
+                <summary>Additional Tasks</summary>
+                <p>Enter additional tasks here.</p>
+
+                <div class="task">
+                    <input type="checkbox" aria-label="Mark task as complete">
+
+                    <label for="task6">Task Name:</label>
+                    <input type="text" id="task6" placeholder="Enter task name">
+
+                    <label for="date6">Due Date:</label>
+                    <input type="date" id="date6">
+
+                    <label for="priority6">Priority:</label>
+                    <select id="priority6">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+                <div class="task">
+                    <input type="checkbox" aria-label="Mark task as complete">
+
+                    <label for="task7">Task Name:</label>
+                    <input type="text" id="task7" placeholder="Enter task name">
+
+                    <label for="date7">Due Date:</label>
+                    <input type="date" id="date7">
+
+                    <label for="priority7">Priority:</label>
+                    <select id="priority7">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+            </details>
+        </section>
+    </main>
+    <footer>
+        <p>Deadline Tracker Group Project | CSCI 1210-001 | 2026</p>
+    </footer>
+</body>
+</html>
