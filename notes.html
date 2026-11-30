@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Fiza Ismail">
+    <meta name="description" content="MagicFlow Notes Page">
+    <meta name="keywords" content="csci, 1210, magicflow, notes, semester project">
+    
+    <title>MagicFlow - Notes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/notes.css">
+</head>
+<!-- notes.html
+			Author:				Fiza Ismail
+			Class:				CSCI 1210
+			Date:				2026-11-30
+			Last revised:	    2026-11-30
+			Assignment:		    Semester Project - MagicFlow
+-->
+<body class="notes-page">
+
+    <header>
+        <h1>MagicFlow Notes</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="tasks.html">Tasks</a>
+            <a href="calendar.html">Calendar</a>
+            <a href="reminders.html">Reminders</a>
+            <a href="notes.html" class="active">Notes</a>
+        </nav>
+    </header>
+    <main>
+        <h2>My Notes</h2>
+        <p>Keep your thoughts, ideas, and important information organized in one place.</p>
+
+        <section class="notes-list">
+
+            <!-- Sticky Notes -->
+
+            <h3>Sticky Notes</h3>
+            <div class="notes-grid">
+
+                <div class="note">
+                    <input type="text" value="Class Notes"
+                        aria-label="Class note title">
+
+                    <textarea placeholder="Write your notes here..."
+                        aria-label="Class notes"></textarea>
+
+                    <label for="date1">Due Date:</label>
+                    <input type="date" id="date1">
+                </div>
+
+                <div class="note">
+                    <input type="text" value="Work Notes"
+                        aria-label="Work note title">
+
+                    <textarea placeholder="Write your notes here..."
+                        aria-label="Work notes"></textarea>
+
+                    <label for="date2">Due Date:</label>
+                    <input type="date" id="date2">
+                </div>
+
+                <div class="note">
+                    <input type="text" value="Personal Notes"
+                        aria-label="Personal note title">
+
+                    <textarea placeholder="Write your notes here..."
+                        aria-label="Personal notes"></textarea>
+
+                    <label for="date3">Due Date:</label>
+                    <input type="date" id="date3">
+                </div>
+
+            </div>
+
+        <details>
+               <summary>Additional Notes</summary>
+
+                <div class="note">
+                    <input type="text" placeholder="Note Title"
+                        aria-label="Additional note title">
+
+                    <textarea placeholder="Write your notes here..."
+                        aria-label="Additional notes"></textarea>
+
+                    <label for="date4">Due Date:</label>
+                    <input type="date" id="date4">
+                </div>
+        </details>
+
+            <!-- To-Do List -->
+
+            <h3>To-Do List</h3>
+
+            <div class="note">
+
+                <div class="note-task">
+                    <input type="checkbox" aria-label="Complete item 1">
+                    <input type="text" placeholder="Enter a task..."
+                        aria-label="Task 1">
+                </div>
+
+                <div class="note-task">
+                    <input type="checkbox" aria-label="Complete item 2">
+                    <input type="text" placeholder="Enter a task..."
+                        aria-label="Task 2">
+                </div>
+
+                <div class="note-task">
+                    <input type="checkbox" aria-label="Complete item 3">
+                    <input type="text" placeholder="Enter a task..."
+                        aria-label="Task 3">
+                </div>
+
+                <div class="note-task">
+                    <input type="checkbox" aria-label="Complete item 4">
+                    <input type="text" placeholder="Enter a task..."
+                        aria-label="Task 4">
+                </div>
+
+            </div>
+
+            <!-- Import and Share Notes -->
+
+            <h3>Import and Share Notes</h3>
+            <div class="note">
+
+                <label for="import-file">Import a File:</label>
+                <input type="file" id="import-file">
+
+                <button type="button" disabled>Send Notes to Phone</button>
+
+                <p class="prototype-message">
+                    Sending notes is unavailable in this prototype.
+                </p>
+
+            </div>
+        </section>
+            
+    </main>
+    <footer>
+        <p>MagicFlow Planner Group Project | CSCI 1210-001 | 2026</p>
+    </footer>
+</body>
+</html>

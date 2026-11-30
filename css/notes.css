@@ -1,0 +1,171 @@
+/*
+    Author:         Fiza Ismail
+    Class:          CSCI 1210
+    Date:           2026-11-30
+    Last revised:   2026-11-30
+    Description:    Styling for the MagicFlow Notes page
+*/
+
+/* Navigation */
+
+nav a.active {
+    background-color: #E8C77C;
+    color: #34465A;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+/* Notes page */
+
+.notes-list h3 {
+    color: #245A86;
+    margin: 25px 0 10px 0;
+}
+
+/* Sticky notes layout */
+
+.notes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.note {
+    background-color: #E9F0F5;
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 1px solid #245A86;
+    border-left: 6px solid #E8C77C;
+    border-radius: 8px;
+    min-width: 0;
+}
+
+/* Note inputs */
+
+.note input[type="text"],
+.note input[type="date"],
+.note textarea {
+    padding: 8px;
+    border: 1px solid #245A86;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    color: #34465A;
+    background-color: white;
+}
+
+.note input[type="text"] {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.notes-grid input[type="text"] {
+    font-weight: bold;
+}
+
+.note textarea {
+    width: 100%;
+    min-height: 150px;
+    margin-bottom: 15px;
+    resize: vertical;
+}
+
+.note label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.note input[type="date"] {
+    width: 100%;
+    margin-top: 8px;
+}
+
+/* Additional notes */
+
+.notes-list details {
+    margin-bottom: 20px;
+}
+
+.notes-list summary {
+    color: #245A86;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+/* To-do list */
+
+.note-task {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.note-task input[type="text"] {
+    margin-bottom: 0;
+    flex: 1;
+    min-width: 0;
+}
+
+.note-task input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.note-task input[type="checkbox"]:checked ~ input[type="text"] {
+    text-decoration: line-through;
+    color: black;
+}
+
+/* Import and share notes */
+
+.note input[type="file"] {
+    display: block;
+    max-width: 100%;
+    margin: 15px 0;
+    font-family: Arial, sans-serif;
+}
+
+.note button {
+    background-color: #245A86;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.note button:disabled {
+    opacity: 0.6;
+}
+
+.prototype-message {
+    font-size: 12px;
+}
+
+/* Keyboard accessibility */
+
+.note input:focus,
+.note textarea:focus,
+.notes-list summary:focus {
+    outline: 2px solid #245A86;
+    outline-offset: 3px;
+}
+
+/* Tablet layout */
+
+@media (max-width: 800px) {
+    .notes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+    .notes-grid {
+        grid-template-columns: 1fr;
+    }
+}
