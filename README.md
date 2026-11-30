@@ -1,3 +1,8 @@
 # Web Design Group Project for CSCI 1210-001.
-Github repo for our group's web design final project.
-Index.html (Task List) created by Dakota Brewer on 11-29-2026.
+
+This project is a general-purpose deadline tracker with a task list, calendar, reminders, and notes.
+
+## Contributors
+
+Dakota Brewer, Krishiv Patel, Fiza Ismail, Jacob Butte, and Andrew Wright.
+Code comments identify who authored which pages for both HTML and CSS.
