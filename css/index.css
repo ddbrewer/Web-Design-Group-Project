@@ -1,0 +1,112 @@
+/* MagicFlow styles - simple shared CSS */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #FAF9F6;
+    color: #34465A;
+}
+
+/* Header and navigation */
+header {
+    background: #245A86;
+    color: #F4F6F8;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0 0 15px;
+    font-family: Georgia, serif;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+nav a:hover {
+    color: #E8C77C;
+}
+
+/* Main page content */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    color: #245A86;
+}
+
+.clock {
+    background: #E9F0F5;
+    color: #245A86;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.today{
+    width: 40vw;
+    color: #245A86;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    float: left;
+    list-style-position: inside;
+}
+
+
+
+.upcoming {
+    width: 40vw;
+    color: #245A86;
+    padding: 20px;
+    padding-right: 80px;
+    border-radius: 10px;
+    text-align: center;
+    float: right;
+    list-style-position: inside;
+
+}
+
+.week {
+    clear: both;
+    flex: 1;
+    text-align: center;
+    padding: 15px 5px;
+    border-radius: 8px;
+    padding-top: 20hv;
+}
+
+.week table{
+margin: 0 auto;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #718096;
+}
+
+@media (max-width: 650px) {
+    .columns, .week {
+        display: block;
+    }
+
+    .week div {
+        margin: 8px 0;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 12px 5px 0;
+    }
+}
