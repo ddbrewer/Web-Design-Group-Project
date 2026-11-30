@@ -1,0 +1,34 @@
+/* Reminders page */
+
+.reminder-list h3 {
+    color: navy;
+    margin: 25px 0 10px 0;
+}
+
+.reminder-list h3:first-child {
+    margin-top: 0;
+}
+
+.reminder {
+    border-left: 6px solid gold;
+}
+
+.reminder input[type="time"],
+.reminder textarea {
+    padding: 8px;
+    border: 1px solid navy;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.reminder textarea {
+    flex: 1 1 250px;
+    min-height: 40px;
+    resize: vertical;
+}
+
+.reminder input[type="checkbox"]:checked~input[type="text"] {
+    text-decoration: line-through;
+    color: black;
+}

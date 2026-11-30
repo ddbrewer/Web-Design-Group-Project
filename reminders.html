@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Group Project Team">
+    <meta name="date" content="11-30-2026">
+    <meta name="last revised" content="11-30-2026">
+    <meta name="description" content="CSCI 1210 Group Project - Deadline Tracker Reminders">
+    <meta name="keywords" content="csci, 1210, group, project, deadline, tracker, reminders">
+    <title>MagicFlow - Reminders</title>
+
+    <!-- reminders.html
+     Author: Andrew Wright
+     Date: 11-30-2026
+     Last Revised: 11-30-2026
+     Description: Reminders page for the group project deadline tracker.
+     -->
+</head>
+
+<body>
+    <header>
+        <h1>MagicFlow Reminders</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="tasks.html">Tasks</a>
+            <a href="calendar.html">Calendar</a>
+            <a href="reminders.html" class="active">Reminders</a>
+            <a href="page5.html">Page 5</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Reminders</h2>
+        <p>Set reminders so you never miss an important deadline.</p>
+
+        <section class="reminder-list"> <!-- Reminder items will be displayed here -->
+
+            <h3>Upcoming</h3>
+
+            <div class="task reminder">
+                <input type="checkbox" aria-label="Mark reminder as done">
+
+                <label for="reminder1">Reminder:</label>
+                <input type="text" id="reminder1" placeholder="Enter reminder title">
+
+                <label for="remdate1">Date:</label>
+                <input type="date" id="remdate1">
+
+                <label for="remtime1">Time:</label>
+                <input type="time" id="remtime1">
+
+                <label for="remrepeat1">Repeat:</label>
+                <select id="remrepeat1">
+                    <option value="never">Never</option>
+                    <option value="daily">Daily</option>
+                    <option value="weekly">Weekly</option>
+                    <option value="monthly">Monthly</option>
+                </select>
+
+                <label for="remnote1">Note:</label>
+                <textarea id="remnote1" placeholder="Add a short note (optional)"></textarea>
+            </div>
+            <div class="task reminder">
+                <input type="checkbox" aria-label="Mark reminder as done">
+
+                <label for="reminder2">Reminder:</label>
+                <input type="text" id="reminder2" placeholder="Enter reminder title">
+
+                <label for="remdate2">Date:</label>
+                <input type="date" id="remdate2">
+
+                <label for="remtime2">Time:</label>
+                <input type="time" id="remtime2">
+
+                <label for="remrepeat2">Repeat:</label>
+                <select id="remrepeat2">
+                    <option value="never">Never</option>
+                    <option value="daily">Daily</option>
+                    <option value="weekly">Weekly</option>
+                    <option value="monthly">Monthly</option>
+                </select>
+
+                <label for="remnote2">Note:</label>
+                <textarea id="remnote2" placeholder="Add a short note (optional)"></textarea>
+            </div>
+            <div class="task reminder">
+                <input type="checkbox" aria-label="Mark reminder as done">
+
+                <label for="reminder3">Reminder:</label>
+                <input type="text" id="reminder3" placeholder="Enter reminder title">
+
+                <label for="remdate3">Date:</label>
+                <input type="date" id="remdate3">
+
+                <label for="remtime3">Time:</label>
+                <input type="time" id="remtime3">
+
+                <label for="remrepeat3">Repeat:</label>
+                <select id="remrepeat3">
+                    <option value="never">Never</option>
+                    <option value="daily">Daily</option>
+                    <option value="weekly">Weekly</option>
+                    <option value="monthly">Monthly</option>
+                </select>
+
+                <label for="remnote3">Note:</label>
+                <textarea id="remnote3" placeholder="Add a short note (optional)"></textarea>
+            </div>
+
+            <details> <!-- Collapsible section, same idea as Additional Tasks on the My Tasks page -->
+                <summary>Additional Reminders</summary>
+                <p>Enter additional reminders here.</p>
+
+                <div class="task reminder">
+                    <input type="checkbox" aria-label="Mark reminder as done">
+
+                    <label for="reminder4">Reminder:</label>
+                    <input type="text" id="reminder4" placeholder="Enter reminder title">
+
+                    <label for="remdate4">Date:</label>
+                    <input type="date" id="remdate4">
+
+                    <label for="remtime4">Time:</label>
+                    <input type="time" id="remtime4">
+
+                    <label for="remrepeat4">Repeat:</label>
+                    <select id="remrepeat4">
+                        <option value="never">Never</option>
+                        <option value="daily">Daily</option>
+                        <option value="weekly">Weekly</option>
+                        <option value="monthly">Monthly</option>
+                    </select>
+
+                    <label for="remnote4">Note:</label>
+                    <textarea id="remnote4" placeholder="Add a short note (optional)"></textarea>
+                </div>
+                <div class="task reminder">
+                    <input type="checkbox" aria-label="Mark reminder as done">
+
+                    <label for="reminder5">Reminder:</label>
+                    <input type="text" id="reminder5" placeholder="Enter reminder title">
+
+                    <label for="remdate5">Date:</label>
+                    <input type="date" id="remdate5">
+
+                    <label for="remtime5">Time:</label>
+                    <input type="time" id="remtime5">
+
+                    <label for="remrepeat5">Repeat:</label>
+                    <select id="remrepeat5">
+                        <option value="never">Never</option>
+                        <option value="daily">Daily</option>
+                        <option value="weekly">Weekly</option>
+                        <option value="monthly">Monthly</option>
+                    </select>
+
+                    <label for="remnote5">Note:</label>
+                    <textarea id="remnote5" placeholder="Add a short note (optional)"></textarea>
+                </div>
+            </details>
+        </section>
+    </main>
+    <footer>
+        <p>Deadline Tracker Group Project | CSCI 1210-001 | 2026</p>
+    </footer>
+    <script src="/csci1210/js/w3c.js"></script>
+</body>
+
+</html>
